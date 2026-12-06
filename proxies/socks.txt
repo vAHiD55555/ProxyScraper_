@@ -1,1 +1,1 @@
-<tr><td class='hd-ip'>187.95.136.46:5678:BR
+<tr><td class='hd-ip'>41.75.84.86:4153:NG
