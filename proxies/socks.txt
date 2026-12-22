@@ -1,1 +1,1 @@
-<tr><td class='hd-ip'>148.230.244.96:1080:MX
+<tr><td class='hd-ip'>92.43.166.54:1080:RU
