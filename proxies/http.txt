@@ -1,1 +1,1 @@
-<tr><td class='hd-ip'>134.35.254.234:1080:YE</td><td class='hd-anon'>Elite
+<tr><td class='hd-ip'>3.106.248.225:11210:AU</td><td class='hd-anon'>Transparent
